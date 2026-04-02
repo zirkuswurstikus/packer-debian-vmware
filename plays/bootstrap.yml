@@ -103,7 +103,7 @@
         content: |
           #!/bin/sh
           IP=$(ip route get 1 | awk '{print $7;exit}')
-          echo "Welcome to Debian 12.8"
+          echo "Welcome to Debian 12.9"
           echo "-------------------"
           echo
           echo "Available Services:"
