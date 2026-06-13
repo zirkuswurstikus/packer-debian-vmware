@@ -1,0 +1,17 @@
+{
+  "pkcs12_path": "/home/root/.config/rmsign/cert.p12",
+  "pkcs12_password": "CHANGE-ME",
+  "input_dir": "/home/root/rmsign-inbox",
+  "output_dir": "/home/root/rmsign-signed",
+  "tsa_url": "",
+  "signature": {
+    "name": "Your Name",
+    "reason": "Approved",
+    "location": "",
+    "contact": "",
+    "visible": true,
+    "page": 0,
+    "rect": [360, 40, 560, 110],
+    "image_path": ""
+  }
+}
